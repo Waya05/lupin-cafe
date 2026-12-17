@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rafiq Café — Warm coffee, friendly company</title>
+  <meta name="description" content="Rafiq Café — cozy coffee shop. Browse our menu, hours, and location." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>  
+    <div class="container top">
+      <a class="logo" href="home.html">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#6b4f4f" />
+              <stop offset="1" stop-color="#c49a6c" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="12" fill="url(#g)" />
+          <path d="M18 38c0 7 6 12 14 12s14-5 14-12H18z" fill="#fff" opacity="0.95" />
+          <path d="M46 28c0-5-4-9-9-9H26c-5 0-9 4-9 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M38 14c0 3-3 5-7 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="brand">Rafiq Café</div>
+          <div class="tag">Warm coffee — friendly company</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="checkout.html" class="active">Checkout</a>
+        <div class="cart-btn" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+      </nav>
+    </div>
+  </header>
+
+<section class="checkout-page">
+
+    <div class="summary">
+        <h3>Order Summary</h3>
+        <ul id="checkout-items"></ul>
+        <p class="total">Total: $<span id="checkout-total">0.00</span></p>
+    </div>
+
+    <form id="checkout-form" class="checkout-form">
+        <h3>Your Info</h3>
+
+        <label>Name</label>
+        <input id="name" required>
+
+        <label>Email</label>
+        <input id="email" type="email" required>
+
+        <label>Address</label>
+        <input id="address" type="address" required>
+
+        <label>Pickup Time</label>
+        <input id="pickup-time" type="time" required>
+
+        <button type="submit" class="place-order">Place Order</button>
+    </form>
+
+</section>
+
+<script src="checkout.js"></script>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Lupin Café</strong><div class="muted"> Coffee first, meaningful moments next</div>
+      </div>
+      <div class="muted">© 2025 Lupin Café — All rights reserved</div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Rafiq Café</title>
+  <meta name="description" content="Find Rafiq Café's location, hours, phone number, and social media links." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <a class="logo" href="home.html">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#6b4f4f" />
+              <stop offset="1" stop-color="#c49a6c" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="12" fill="url(#g)" />
+          <path d="M18 38c0 7 6 12 14 12s14-5 14-12H18z" fill="#fff" opacity="0.95" />
+          <path d="M46 28c0-5-4-9-9-9H26c-5 0-9 4-9 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M38 14c0 3-3 5-7 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="brand">Rafiq Café</div>
+          <div class="tag">Warm coffee — friendly company</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="checkout.html">Checkout</a>
+        <div class="cart-btn" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section style="padding: 60px 16px;">
+      <div class="center">
+        <h1 style="text-align: center; margin-bottom: 40px;">Contact & Location</h1>
+        <div class="split">
+          <div>
+            <p class="small"><strong>📍 Address</strong><br>Imus Cavite, Barangay 16, Manila</p>
+            <p class="small"><strong>🕖 Hours</strong><br>Monday – Friday: 7:00 AM – 8:00 PM<br>Saturday – Sun: 8:00 AM – 9:00 PM</p>
+            <p class="small"><strong>📞 Phone</strong><br>+63 912 345 6789</p>
+            <p class="small"><strong>📩 Email</strong><br><a href="mailto:hello@Jamescafe.ph">hello@Jamescafe.ph</a></p>
+          </div>
+          <div>
+            <div class="card" style="padding:10px">
+              <h3>✅ Follow Us</h3>
+              <p class="muted">Instagram: <a href="#">@LupinCafe</a><br>Facebook: <a href="#">Lupin Café</a></p>
+            </div>
+            <div class="cards" style="margin-top:12px;background:var(--card);padding:10px;box-shadow:0 8px 20px rgba(245, 242, 242, 0.04);background-color: #3a2620;">
+              <h3>📝 Notes</h3>
+              <p class="muted">We welcome private bookings — email us for group reservations and events.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Lupin Café</strong><div class="muted"> Coffee first, meaningful moments next</div>
+      </div>
+      <div class="muted">© 2025 Lupin Café — All rights reserved</div>
+    </div>
+  </footer>
+</body>
+</html>

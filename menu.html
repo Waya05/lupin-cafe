@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — Lupin Café</title>
+  <meta name="description" content="Browse our coffee menu, specials, pastries, and light meals at Rafiq Café." />
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+  <script src="checkout.js"></script>
+  
+</head>
+<body>
+
+  <header>
+    <div class="container top">
+      <a class="logo" href="home.html">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#6b4f4f" />
+              <stop offset="1" stop-color="#c49a6c" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="12" fill="url(#g)" />
+          <path d="M18 38c0 7 6 12 14 12s14-5 14-12H18z" fill="#fff" opacity="0.95" />
+          <path d="M46 28c0-5-4-9-9-9H26c-5 0-9 4-9 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M38 14c0 3-3 5-7 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="brand">Lupin</div>
+          <div class="tag">Coffee first, meaningful moments next</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="checkout.html">Checkout</a>
+        <div class="cart-btn" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+      </nav>
+    </div>
+    
+</header>
+
+  </header>
+
+  <main>
+    <section style="padding: 60px 16px;">
+      <div style="max-width:var(--maxw);margin:0 auto">
+        <h1 style="margin-top:0; text-align: center; margin-bottom: 40px;">Our Menu</h1>
+        <div class="menu-grid" style="margin-top:12px">
+          
+            <div class="menu-item">
+ <section class="menu-section">
+        <h2>Coffee</h2>
+        <div class="menu-grid">
+            <div class="card">
+                <img src="Espresso.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p class="price">75.00</p>
+                <button onclick="addToCart('Pancake', 75.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Americano.jpg" alt="Americano">
+                <h3>Americano</h3>
+                 <p class="price">80.00</p>
+                <button onclick="addToCart('Americano', 80.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Latte.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <p class="price">85.00</p>
+                <button onclick="addToCart('Latte', 85.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Cappuccino.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p class="price">75.00</p>
+                <button onclick="addToCart('Cappuccino', 75.00)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>Specials & Drinks</h2>
+        <div class="menu-grid">
+            <div class="card">
+                <img src="House Mocha.jpg" alt="House Mocha">
+                <h3>House Mocha</h3>
+                <p class="price">75.00</p>
+                <button onclick="addToCart('House Mochae', 75.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Iced Brew.jpg" alt="Iced Brew">
+                <h3>Iced Brew</h3>
+                <p class="price">95.00</p>
+                <button onclick="addToCart('Iced Brew', 95.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Matcha Latte.jpg" alt="Matcha Latte">
+                <h3>Matcha Latte</h3>
+               <p class="price">90.00</p>
+                <button onclick="addToCart('Matcha Latte', 90.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Chai Tea.jpg" alt="Chai Tea">
+                <h3>Chai Tea</h3>
+                <p class="price">120.00</p>
+                <button onclick="addToCart('Chai Tea', 120.00)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>Pastries</h2>
+        <div class="menu-grid">
+            <div class="card">
+                <img src="croissant.jpg" alt="Croissant">
+                <h3>Croissant</h3>
+               <p class="price">180.00</p>
+                <button onclick="addToCart('Croissant', 180.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="muffin.jpg" alt="Blueberry Muffin">
+                <h3>Blueberry Muffin</h3>
+                <p class="price">140.00</p>
+                <button onclick="addToCart('Blueberry Muffin', 140.00)">Add to Cart</button>
+            </div>
+             <div class="card">
+                <img src="Alfajor.jpg" alt="Alfajor">
+                 <h3>Alfajor</h3>
+                <p class="price">160.00</p>
+                <button onclick="addToCart('Alfajor', 160.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Bombolone.jpg" alt="Bombolone">
+                <h3>Bombolone</h3>
+                <p class="price">130.00</p>
+                <button onclick="addToCart('Bombolone', 130.00)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>Light Meals</h2>
+        <div class="menu-grid">
+            <div class="card">
+                <img src="banana-bread.jpg" alt="Banana Bread">
+                <h3>Banana Bread Slice</h3>
+                <p class="price">50.00</p>
+                <button onclick="addToCart('Banana Bread Slice', 50.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="almond-cookie.jpg" alt="Almond Cookie">
+                <h3>Almond Cookie</h3>
+                <p class="price">80.00</p>
+                <button onclick="addToCart('Almond Cookie', 80.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Pancake.jpg" alt="Pancake">
+                <h3>Pancake</h3>
+                <p class="price">30.00</p>
+                <button onclick="addToCart('Pancake', 30.00)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Bananaque.jpg" alt="Banana">
+                <h3>Bananaque</h3>
+               <p class="price">25.00</p>
+                  <button onclick="addToCart('Bananaque', 120.00)">Add to Cart</button>
+            </div>
+
+<div id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p class="total">Total: $<span id="cart-total">0.00</span></p>
+    <button class="checkout-btn" onclick="goToCheckout()">Checkout</button>
+</div>
+        </div>
+    </section>
+ 
+
+
+
+</body>
+</html>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Lupin Café</strong><div class="muted"> Coffee first, meaningful moments next</div>
+      </div>
+      <div class="muted">© 2025 Lupin Café — All rights reserved</div>
+    </div>
+  </footer>
+</body>
+</html>

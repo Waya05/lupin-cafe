@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lupin Café — >Coffee first, meaningful moments next</title>
+  <meta name="description" content="Rafiq Café — cozy coffee shop. Browse our menu, hours, and location." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>  
+    <div class="container top">
+      <a class="logo" href="home.html">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <defs> 3
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#6b4f4f" />
+              <stop offset="1" stop-color="#c49a6c" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="12" fill="url(#g)" />
+          <path d="M18 38c0 7 6 12 14 12s14-5 14-12H18z" fill="#fff" opacity="0.95" />
+          <path d="M46 28c0-5-4-9-9-9H26c-5 0-9 4-9 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M38 14c0 3-3 5-7 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="brand">Lupin Café</div>
+          <div class="tag">Coffee first, meaningful moments next</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="home.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="checkout.html">Checkout</a>
+        <div class="cart-btn" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Daily Grind Café</span>
+        <h1>Welcome to Lupin Café ⋆☕︎˖ </h1>
+        <p class="lead muted">Freshly roasted coffee, warm pastries, and even warmer conversations .
+              Come in—you belong here. ° ༘⋆☕🖇₊˚ෆ </p>
+        <p style="margin-top:14px"><a class="button" href="menu.html">View Menu</a></p>
+      </div>
+      <div class="photo">
+        <img alt="A cup of coffee on a wooden table" src="https://i.pinimg.com/1200x/a1/00/be/a100bef066aaa1b34302c59e2cfb535b.jpg">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Lupin Café</strong><div class="muted"> Coffee first, meaningful moments next</div>
+      </div>
+      <div class="muted">© 2025 Lupin Café — All rights reserved</div>
+    </div>
+  </footer>
+</body>
+</html>

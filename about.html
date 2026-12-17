@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us — Rafiq Café</title>
+  <meta name="description" content="Learn about Rafiq Café's story, values, and what to expect from our cozy coffee shop." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <a class="logo" href="home.html">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#6b4f4f" />
+              <stop offset="1" stop-color="#c49a6c" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="12" fill="url(#g)" />
+          <path d="M18 38c0 7 6 12 14 12s14-5 14-12H18z" fill="#fff" opacity="0.95" />
+          <path d="M46 28c0-5-4-9-9-9H26c-5 0-9 4-9 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M38 14c0 3-3 5-7 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="brand">Rafiq Café</div>
+          <div class="tag">Warm coffee — friendly company</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="checkout.html">Checkout</a>
+        <div class="cart-btn" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section style="padding: 60px 16px;">
+      <div class="center">
+        <h1 style="text-align: center; margin-bottom: 40px;">About Rafiq Café</h1>
+        <div class="cards">
+          <div class="card">
+            <h3>Our Story</h3>
+            <p class="muted">Rafiq Café began as a small idea: to build a welcoming space where neighbors could meet and enjoy exceptional coffee. We source beans from sustainable farms and roast them with care.</p>
+          </div>
+          <div class="card">
+            <h3>Our Values</h3>
+            <p class="muted">Community, sustainability, and quality. From our baristas to our suppliers, we cultivate respectful relationships that show in every cup.</p>
+          </div>
+          <div class="card">
+            <h3>What to Expect</h3>
+            <p class="muted">A friendly smile, reliable Wi-Fi, and pastries baked fresh daily. Bring a book or meet a friend — Rafiq Café is your second living room.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Lupin Café</strong><div class="muted"> Coffee first, meaningful moments next</div>
+      </div>
+      <div class="muted">© 2025 Lupin Café — All rights reserved</div>
+    </div>
+  </footer>
+</body>
+</html>
